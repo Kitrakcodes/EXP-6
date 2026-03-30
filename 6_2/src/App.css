@@ -1,0 +1,60 @@
+/* Full page centering */
+.page-center {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: Arial, sans-serif;
+}
+
+/* Card style */
+.card {
+  background: #ffffff;
+  padding: 30px 90px;
+  border-radius: 10px;
+  max-width: 950px;
+  width: 100%;                 /* ensures responsiveness */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* Inputs */
+.card input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+.card input:focus {
+  border-color: #667eea;
+}
+
+/* Error text */
+.error {
+  color: red;
+  font-size: 12px;
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+/* Button */
+.card button {
+  width: 100;
+  padding: 10px;
+  background: #667eea;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #5a67d8;
+}
